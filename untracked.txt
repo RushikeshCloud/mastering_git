@@ -1,0 +1,6 @@
+normal text file
+nothing to do here
+adnd ignore me
+just some text
+--- IGNORE ---
+    
