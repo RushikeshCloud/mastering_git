@@ -1,6 +1,19 @@
+Hello Git
+
+--I am adding this from the feature branch
+
+
+
+
 # Random Code — Python: Random Password Generator
 
 A small, self-contained script that generates secure random passwords.
+
+
+
+
+
+
 
 ```python
 #!/usr/bin/env python3
